@@ -1,0 +1,12 @@
+{
+  "name": "tri-green-energies",
+  "version": "1.0.0",
+  "description": "Tri-Green Energies solar EPC marketing site with a lightweight contact-form backend.",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
